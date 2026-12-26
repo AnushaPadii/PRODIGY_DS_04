@@ -43,3 +43,4 @@ weighted avg       0.61      0.61      0.61      1000
 
 ## Limitations
 The labels and tweets describe this dataset only, not current public opinion. Text cleaning keeps English letters only, and sarcasm is hard for this kind of model.
+
